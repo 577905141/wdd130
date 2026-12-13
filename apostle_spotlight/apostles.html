@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apostles Spotlight</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 30px 15px;
+            background-color: #e8eded;
+            font-family: Arial, sans-serif;
+        }
+
+        .spotlight {
+            box-sizing: border-box;
+            width: 635px;
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 10px 15px 25px;
+            border: 6px solid black;
+            border-radius: 30px;
+            background-color: #174477;
+            background-image: url("images/christus.webp");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0 0 12px;
+            font-size: 28px;
+            font-weight: normal;
+        }
+
+        h2 {
+            margin: 12px 0;
+            font-size: 18px;
+            font-weight: normal;
+        }
+
+        .presidency {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 10px;
+        }
+
+        .presidency img {
+            width: 90px;
+            height: 90px;
+        }
+
+        .apostles {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            justify-items: center;
+            align-items: center;
+            gap: 18px 8px;
+            width: 360px;
+            max-width: 100%;
+            margin: 0 auto;
+        }
+
+        .apostles img {
+            width: 62px;
+            height: 62px;
+        }
+
+        .presidency img,
+        .apostles img {
+            box-sizing: content-box;
+            display: block;
+            object-fit: cover;
+            border: 5px solid white;
+            border-radius: 50%;
+            transition: border-color 0.25s ease,
+                        transform 0.25s ease;
+        }
+
+        .presidency img:hover,
+        .apostles img:hover {
+            border-color: #00e5ff;
+            transform: scale(1.08);
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 15px 8px;
+            }
+
+            .spotlight {
+                padding: 10px 6px 20px;
+                border-radius: 22px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            h2 {
+                font-size: 15px;
+            }
+
+            .presidency {
+                gap: 8px;
+            }
+
+            .presidency img {
+                width: 65px;
+                height: 65px;
+            }
+
+            .apostles {
+                gap: 12px 4px;
+            }
+
+            .apostles img {
+                width: 48px;
+                height: 48px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="spotlight">
+
+        <h1>First Presidency</h1>
+
+  
+    <section class="presidency">
+     <img src="images/eyring.webp" alt="Henry B. Eyring">
+     <img src="images/oaks.webp" alt="Dallin H. Oaks">
+     <img src="images/christofferson.webp" alt="D. Todd Christofferson">
+    </section>
+
+        <h2>Quorum of the Twelve Apostles</h2>
+
+        <section class="apostles">
+            <img src="images/anderson.webp" alt="Apostle">
+            <img src="images/bednar.webp" alt="Apostle">
+            <img src="images/causse.webp" alt="Apostle">
+            <img src="images/soares.webp" alt="Apostle">
+
+            <img src="images/uchtdorf.webp" alt="Apostle">
+            <img src="images/cook.webp" alt="Apostle">
+            <img src="images/gilbert.webp" alt="Apostle">
+            <img src="images/gong.webp" alt="Apostle">
+
+            <img src="images/kearon.webp" alt="Apostle">
+            <img src="images/rasband.webp" alt="Apostle">
+            <img src="images/renlund.webp" alt="Apostle">
+            <img src="images/stevenson.webp" alt="Apostle">
+        </section>
+
+    </main>
+</body>
+</html>
+
